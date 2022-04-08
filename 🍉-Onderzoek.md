@@ -18,6 +18,18 @@ Tijdens mijn onderzoek op Can I Use, ben ik erachter gekomen dat er bepaalde inp
 - Firefox 2 - 3.6
 - Opera 10.1
 
+Verder ben ik erachter gekomen met behulp van Can I Use, dat de "defer" attribute niet overal wordt gesupport. Hierdoor heb ik mijn script tag onderaan mijn HTML-bestand gezet, zodat de HTML eerder laad dan de Javascript.
+
+Defer wordt niet ondersteund op:
+- Firefox: 2-3
+- Chrome: 4-7
+- Safari: 3.1-4
+- Opera: 10-12.1
+- Safari On Ios: 3.2-4.3
+- Opera Mini: All
+- Android Browser 2.1-2.3
+- Opera Mobile 12-12.1
+
 ## 🚀 CSS
 Verder wilde ik gebruik maken van display flex. Echter wordt flex niet goed ondersteund op de meeste browsers. Denk hierbij aan:
 - IE 6-9
