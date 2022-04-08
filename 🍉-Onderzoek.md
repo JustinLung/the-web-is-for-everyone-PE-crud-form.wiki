@@ -1,7 +1,29 @@
 **Tijdens het maken van deze deeltaak, ben ik gaan onderzoeken wat voor technieken mogelijk zijn om mijn CRUD Form (Create, Read, Update & Delete) enhanced te maken. Hierbij heb ik onderzocht wat verschillende browsers kunnen. Met behulp van [caniuse.com](https://caniuse.com/), heb ik onderzocht wat voor technieken mogelijk zijn.**
 
 ## HTML
+Tijdens mijn onderzoek op Can I Use, ben ik erachter gekomen dat er bepaalde input types niet worden gesupport op bepaalde browsers. Denk hierbij aan: 
+
+- IE 6-9
+- Firefox 2 - 3.6
+- Opera 10.1
 
 ## CSS
+Verder wilde ik gebruik maken van display flex. Echter wordt flex niet goed ondersteund op de meeste browsers. Denk hierbij aan:
+- IE 6-9
+- Opera 10-11.5
+- Opera Mobile 12
 
+Zelf heb ik de oplossing gevonden om met margin's te werken. 
+
+``` css
+
+main {
+ text-align: center;
+}
+
+form {
+ margin: auto;
+{
+```
 ## JS
+
