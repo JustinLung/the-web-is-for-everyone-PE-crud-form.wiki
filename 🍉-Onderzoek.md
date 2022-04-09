@@ -118,3 +118,9 @@ Er zijn een aantal browsers waar de querySelector niet wordt ondersteund. Hiervo
 - Opera Mobile: 12-12.1
 
 De oplossing voor het niet gebruiken van een let keyword, is het gebruik maken van `var`
+
+> addEventListener
+- IE: 6-8
+
+De oplossing voor het de addEventListener, is de `onclick` event handler.
+
