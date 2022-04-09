@@ -36,7 +36,7 @@ Verder wilde ik gebruik maken van display flex. Echter wordt flex niet goed onde
 - Opera 10-11.5
 - Opera Mobile 12
 
-Zelf heb ik de oplossing gevonden om met margin's te werken. 
+Zelf heb ik er voor gekozen om met margin's te werken, zodat ik deze problemen kan vermijden. 
 
 ``` css
 
@@ -48,5 +48,73 @@ form {
  margin: auto;
 {
 ```
-## 😁 JS
 
+CSS Properties die niet goed worden ondersteund op andere browsers: 
+
+> Border-radius
+- IE: 6-8
+- Opera: 10.1
+- Opera Mini: All
+
+> Outline
+- IE: 6-7
+
+> Transition
+- IE: 6-9 
+- Firefox: 2-3.6
+- Opera: 10.1
+
+> :root
+- IE: 6-8
+- Android Browser: 2.1-4.4.4
+- Opera Mobile: 12-12.1
+
+## 😁 Javascript
+Er zijn een aantal browsers die sommige technieken niet goed ondersteunen. 
+Denk hierbij aan de fetch(), querySelector, addEventListener
+
+> Fetch
+- IE: 6-11
+- Edge: 12-13
+- Firefox: 2-38
+- Chrome: 4-39
+- Safari: 3.1-10
+- Opera: 10-26
+- Safari on iOS: 3.2-10.2
+- Opera Mini: All
+- Android Browser: 2.1-4.4.4
+- Opera Mobile: 12-12.1
+
+Echter is er bij de FetchAPI voor veel browsers niet goed ondersteund. Hiervoor heb ik een oplossing bedacht om een feature detection in te bouwen in client-side JavaScript.
+
+```js
+
+  if (window.fetch) {
+  // Maak gebruik van Fetch
+  } else {
+  // Andere manier om een request te doen (XHR)
+  }
+
+```
+
+Verder, als JavaScript uit staat, kan de applicatie nog steeds gedraaid worden met behulp van de server. Hiervoor is er een node back-end gebouwd, waarbij er nog steeds get/post request gedaan kunnen worden.
+
+> querySelector/querySelectorAll
+- IE: 6-7
+- Firefox: 2-3
+
+Er zijn een aantal browsers waar de querySelector niet wordt ondersteund. Hiervoor is de oplossing om een getElementById te gebruiken, zodat dit voor elke browser werkt.
+
+> let Keyword
+- IE: 6-10
+- Firefox: 2-43
+- Chrome: 4-40
+- Safari: 3.1-9.1
+- Opera: 10-12.1
+- Opera: 15-27
+- Safari on iOS: 3.2-9.3
+- Opera Mini: All
+- Android Browser: 2.1-4.4.4
+- Opera Mobile: 12-12.1
+
+De oplossing voor het niet gebruiken van een let keyword, is het gebruik maken van `var`
